@@ -1,0 +1,10 @@
+              precision    recall  f1-score   support
+
+     ChatGPT       0.97      0.94      0.95        32
+      Claude       0.94      0.97      0.95        32
+    DeepSeek       0.90      0.81      0.85        32
+      Gemini       0.89      0.97      0.93        32
+
+    accuracy                           0.92       128
+   macro avg       0.92      0.92      0.92       128
+weighted avg       0.92      0.92      0.92       128

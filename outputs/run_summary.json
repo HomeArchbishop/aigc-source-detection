@@ -1,0 +1,18 @@
+{
+  "model": "TfidfVectorizer + LinearSVC",
+  "features": 50000,
+  "classes": 4,
+  "class_names": [
+    "ChatGPT",
+    "Claude",
+    "DeepSeek",
+    "Gemini"
+  ],
+  "valid_accuracy": 0.8952,
+  "test_accuracy": 0.9219,
+  "test_macro_f1": 0.921,
+  "train_samples": 588,
+  "valid_samples": 124,
+  "test_samples": 128,
+  "seed": 42
+}

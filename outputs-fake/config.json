@@ -1,0 +1,25 @@
+{
+  "data_path": "data/dataset-fake.jsonl",
+  "random_seed": 42,
+  "split_method": "group_by_prompt_id",
+  "train_ratio": 0.7,
+  "valid_ratio": 0.15,
+  "test_ratio": 0.15,
+  "remove_format": false,
+  "vectorizer": {
+    "type": "TfidfVectorizer",
+    "analyzer": "char",
+    "ngram_range": [
+      2,
+      5
+    ],
+    "max_features": 50000,
+    "min_df": 2,
+    "sublinear_tf": true
+  },
+  "classifier": {
+    "type": "LinearSVC",
+    "C": 1.0,
+    "class_weight": null
+  }
+}

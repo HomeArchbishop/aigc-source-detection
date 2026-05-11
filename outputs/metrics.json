@@ -1,0 +1,8 @@
+{
+  "valid_accuracy": 0.8952,
+  "valid_macro_f1": 0.893,
+  "valid_weighted_f1": 0.893,
+  "test_accuracy": 0.9219,
+  "test_macro_f1": 0.921,
+  "test_weighted_f1": 0.921
+}

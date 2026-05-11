@@ -1,0 +1,201 @@
+model,feature,weight,rank
+ChatGPT,”，,0.6158,1
+ChatGPT,” ,0.6033,2
+ChatGPT,，而不,0.5756,3
+ChatGPT,，把,0.5741,4
+ChatGPT,”。,0.5708,5
+ChatGPT,不是,0.5675,6
+ChatGPT,而不是,0.55,7
+ChatGPT,而不,0.5377,8
+ChatGPT,，“,0.5194,9
+ChatGPT,很多人,0.5164,10
+ChatGPT,？”,0.5151,11
+ChatGPT,可以,0.5142,12
+ChatGPT, “,0.4984,13
+ChatGPT,，而不是,0.4924,14
+ChatGPT,，是,0.4843,15
+ChatGPT,很多,0.4607,16
+ChatGPT,并不,0.4601,17
+ChatGPT,安全,0.446,18
+ChatGPT,服务,0.4445,19
+ChatGPT,”的,0.4368,20
+ChatGPT,。 “,0.4276,21
+ChatGPT, 第,0.4208,22
+ChatGPT,多人,0.4066,23
+ChatGPT,。” ,0.4061,24
+ChatGPT,一边,0.3932,25
+ChatGPT,、可,0.3894,26
+ChatGPT,是在,0.3856,27
+ChatGPT,。 第,0.385,28
+ChatGPT,一下,0.3829,29
+ChatGPT,象一下，你,0.3824,30
+ChatGPT,一下，你,0.3824,31
+ChatGPT,下，你,0.3824,32
+ChatGPT,一下，,0.374,33
+ChatGPT,二，,0.3713,34
+ChatGPT,关键,0.3671,35
+ChatGPT,。其,0.367,36
+ChatGPT,，一,0.3643,37
+ChatGPT,下，,0.3629,38
+ChatGPT,”“,0.3618,39
+ChatGPT,不同,0.3567,40
+ChatGPT,？” ,0.3558,41
+ChatGPT,有一,0.3524,42
+ChatGPT,。”,0.3505,43
+ChatGPT,整体,0.35,44
+ChatGPT,，就,0.3489,45
+ChatGPT,时间,0.3454,46
+ChatGPT,场景,0.3452,47
+ChatGPT,头，,0.3427,48
+ChatGPT,用，,0.3423,49
+ChatGPT,第一,0.3365,50
+Claude,**,1.6247,1
+Claude,。 ,1.3129,2
+Claude,"。""",0.6768,3
+Claude,** ,0.6432,4
+Claude,* ,0.6432,5
+Claude,需要,0.6226,6
+Claude,。这,0.6166,7
+Claude,# ,0.5907,8
+Claude,"""的",0.5704,9
+Claude,"""。",0.5483,10
+Claude,？**,0.5322,11
+Claude,？*,0.5322,12
+Claude,应用,0.532,13
+Claude, **,0.5292,14
+Claude, *,0.5292,15
+Claude,"的""",0.489,16
+Claude,"""，",0.4874,17
+Claude,？** ,0.4696,18
+Claude,关。 ,0.4437,19
+Claude,有关。 ,0.4437,20
+Claude,""" ",0.4437,21
+Claude,多个,0.4266,22
+Claude,等多,0.4129,23
+Claude,"：""",0.4125,24
+Claude,研究,0.412,25
+Claude, 想象,0.4096,26
+Claude,工作,0.3971,27
+Claude, 想,0.3966,28
+Claude,重要,0.392,29
+Claude, 李,0.3883,30
+Claude,设计,0.3855,31
+Claude,。 *,0.3802,32
+Claude,。 **,0.3802,33
+Claude,这些,0.3788,34
+Claude,的是,0.3744,35
+Claude,应该,0.3738,36
+Claude,"。"" ",0.3724,37
+Claude,等多个,0.3683,38
+Claude,——,0.3663,39
+Claude,，这,0.3606,40
+Claude,本身,0.3593,41
+Claude,流动,0.3566,42
+Claude,业界,0.3499,43
+Claude,医生,0.3431,44
+Claude,的应用,0.3427,45
+Claude,的重,0.3405,46
+Claude,采用,0.3354,47
+Claude,的应,0.3334,48
+Claude,新的,0.3328,49
+Claude, 最,0.3327,50
+DeepSeek,——,1.2318,1
+DeepSeek,”——,0.5313,2
+DeepSeek,”—,0.5313,3
+DeepSeek,中国,0.5252,4
+DeepSeek,00,0.4385,5
+DeepSeek,：“,0.4125,6
+DeepSeek,——这,0.3941,7
+DeepSeek,—这,0.3941,8
+DeepSeek,。可,0.3896,9
+DeepSeek,？ 答：,0.3893,10
+DeepSeek,。比,0.3843,11
+DeepSeek,手机,0.3754,12
+DeepSeek,？ 答,0.3705,13
+DeepSeek,30,0.37,14
+DeepSeek,20,0.3678,15
+DeepSeek,%，,0.3667,16
+DeepSeek,。无论是,0.3641,17
+DeepSeek,突破,0.3587,18
+DeepSeek,），,0.3586,19
+DeepSeek,，每,0.353,20
+DeepSeek,0%,0.3514,21
+DeepSeek,。比如,0.348,22
+DeepSeek,，提出,0.331,23
+DeepSeek,202,0.3307,24
+DeepSeek,02,0.3307,25
+DeepSeek,比如,0.3295,26
+DeepSeek,每天,0.3293,27
+DeepSeek,，中,0.3233,28
+DeepSeek,10,0.3219,29
+DeepSeek,的“,0.319,30
+DeepSeek,底线,0.318,31
+DeepSeek,，每一,0.3148,32
+DeepSeek,为主,0.3139,33
+DeepSeek,。”,0.3135,34
+DeepSeek,。以,0.3129,35
+DeepSeek,子，,0.3122,36
+DeepSeek,如你,0.3086,37
+DeepSeek,老陈,0.3052,38
+DeepSeek, 答：,0.3028,39
+DeepSeek,我的,0.3018,40
+DeepSeek,”我,0.3004,41
+DeepSeek,每一,0.3001,42
+DeepSeek,（如,0.2995,43
+DeepSeek,出“,0.2987,44
+DeepSeek,动态,0.2969,45
+DeepSeek,——当,0.2967,46
+DeepSeek,答：,0.2945,47
+DeepSeek,可为,0.294,48
+DeepSeek,沉默,0.2889,49
+DeepSeek,，老,0.2872,50
+Gemini,不仅,1.0761,1
+Gemini,仅是,0.8809,2
+Gemini,，更,0.7725,3
+Gemini,不仅是,0.7624,4
+Gemini,，更是,0.7596,5
+Gemini,更是,0.7352,6
+Gemini,逻辑,0.7011,7
+Gemini,的“,0.6971,8
+Gemini,复杂,0.657,9
+Gemini,核心,0.626,10
+Gemini,是一,0.6209,11
+Gemini,单来说,0.6174,12
+Gemini,单来,0.6174,13
+Gemini,简单来说,0.6174,14
+Gemini,简单来,0.6174,15
+Gemini,能够,0.6139,16
+Gemini,随着,0.5904,17
+Gemini,。在,0.5776,18
+Gemini,杂的,0.5664,19
+Gemini,通过,0.553,20
+Gemini,单来说，,0.5349,21
+Gemini,简单来说，,0.5349,22
+Gemini,，那,0.52,23
+Gemini,旨在,0.5193,24
+Gemini,复杂的,0.5156,25
+Gemini,一种,0.5117,26
+Gemini,深度,0.5075,27
+Gemini,，从而,0.5039,28
+Gemini,从而,0.5039,29
+Gemini,像是,0.4974,30
+Gemini,的核,0.4867,31
+Gemini,的核心,0.4762,32
+Gemini,精准,0.4746,33
+Gemini,实现,0.4585,34
+Gemini,，通过,0.4571,35
+Gemini,，通,0.4449,36
+Gemini,像是一,0.4328,37
+Gemini,就像是,0.4319,38
+Gemini,，将,0.4258,39
+Gemini,中，,0.425,40
+Gemini,一场,0.4161,41
+Gemini,我们,0.4152,42
+Gemini,在这,0.4149,43
+Gemini,的逻,0.4142,44
+Gemini,的逻辑,0.4142,45
+Gemini,仅仅,0.4033,46
+Gemini,这不仅,0.4033,47
+Gemini,转型,0.4027,48
+Gemini,构建,0.3994,49
+Gemini,基石,0.3969,50

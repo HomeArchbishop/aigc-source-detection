@@ -1,0 +1,9 @@
+{
+  "num_prompts": 210,
+  "prompt_model_count_distribution": {
+    "prompts_with_1_model": 0,
+    "prompts_with_2_models": 0,
+    "prompts_with_3_models": 0,
+    "prompts_with_4_models": 210
+  }
+}

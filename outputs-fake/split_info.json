@@ -1,0 +1,26 @@
+{
+  "train_size": 588,
+  "valid_size": 124,
+  "test_size": 128,
+  "train_prompt_count": 147,
+  "valid_prompt_count": 31,
+  "test_prompt_count": 32,
+  "model_distribution_train": {
+    "ChatGPT": 147,
+    "Claude": 147,
+    "DeepSeek": 147,
+    "Gemini": 147
+  },
+  "model_distribution_valid": {
+    "ChatGPT": 31,
+    "Claude": 31,
+    "DeepSeek": 31,
+    "Gemini": 31
+  },
+  "model_distribution_test": {
+    "ChatGPT": 32,
+    "Claude": 32,
+    "DeepSeek": 32,
+    "Gemini": 32
+  }
+}

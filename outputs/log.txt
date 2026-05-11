@@ -1,0 +1,66 @@
+python src/train.py --data data/dataset.jsonl --out outputs --seed 42
+
+============================================================
+Step 1: Loading data...
+Loaded 840 samples after cleaning.
+
+============================================================
+Step 2: Data overview
+Total samples: 840
+Model classes (4): ['ChatGPT', 'Claude', 'DeepSeek', 'Gemini']
+  ChatGPT: 210 samples
+  Claude: 210 samples
+  DeepSeek: 210 samples
+  Gemini: 210 samples
+Prompt count: 210
+Text length - mean: 330.9, median: 323, min: 173, max: 870
+
+============================================================
+Step 3: Splitting data by prompt_id...
+Train: 588 samples, 147 prompts
+Valid: 124 samples, 31 prompts
+Test:  128 samples, 32 prompts
+
+============================================================
+Step 4: Training pipeline...
+Training complete.
+
+============================================================
+Step 5: Evaluation
+
+Validation:
+  Accuracy:   0.8952
+  Macro F1:   0.8930
+  Weighted F1: 0.8930
+
+Test:
+  Accuracy:   0.9219
+  Macro F1:   0.9210
+  Weighted F1: 0.9210
+
+Classification Report (Test):
+              precision    recall  f1-score   support
+
+     ChatGPT       0.97      0.94      0.95        32
+      Claude       0.94      0.97      0.95        32
+    DeepSeek       0.90      0.81      0.85        32
+      Gemini       0.89      0.97      0.93        32
+
+    accuracy                           0.92       128
+   macro avg       0.92      0.92      0.92       128
+weighted avg       0.92      0.92      0.92       128
+
+Confusion matrix saved.
+
+============================================================
+Extracting feature weights...
+Saved top 50 features per class.
+
+============================================================
+Step 6: Saving model and summary...
+Model saved to outputs/model.joblib
+
+============================================================
+Training complete!
+All outputs saved to outputs/
+Test accuracy: 0.9219

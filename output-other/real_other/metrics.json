@@ -1,0 +1,31 @@
+{
+  "accuracy": 0.275,
+  "macro_f1": 0.2645,
+  "weighted_f1": 0.2645,
+  "per_class": {
+    "ChatGPT": {
+      "precision": 0.25,
+      "recall": 0.15,
+      "f1": 0.1875,
+      "support": 20
+    },
+    "Claude": {
+      "precision": 0.3,
+      "recall": 0.45,
+      "f1": 0.36,
+      "support": 20
+    },
+    "DeepSeek": {
+      "precision": 0.2222,
+      "recall": 0.2,
+      "f1": 0.2105,
+      "support": 20
+    },
+    "Gemini": {
+      "precision": 0.3,
+      "recall": 0.3,
+      "f1": 0.3,
+      "support": 20
+    }
+  }
+}

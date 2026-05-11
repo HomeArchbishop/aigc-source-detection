@@ -1,0 +1,37 @@
+{
+  "total_samples": 840,
+  "model_types": [
+    "ChatGPT",
+    "Claude",
+    "DeepSeek",
+    "Gemini"
+  ],
+  "model_counts": {
+    "ChatGPT": 210,
+    "Claude": 210,
+    "DeepSeek": 210,
+    "Gemini": 210
+  },
+  "num_prompts": 210,
+  "prompt_sample_stats": {
+    "count": 210,
+    "mean": 4,
+    "std": 0,
+    "min": 4,
+    "25%": 4,
+    "50%": 4,
+    "75%": 4,
+    "max": 4
+  },
+  "text_length_stats": {
+    "mean": 320.05,
+    "std": 66.36562054247727,
+    "min": 156,
+    "max": 644,
+    "median": 315.5
+  },
+  "models_per_prompt_stats": {
+    "prompts_with_all_models": 210,
+    "prompts_with_partial_models": 0
+  }
+}
